@@ -1,0 +1,7 @@
+Classifier,Accuracy,Precision,Recall,F1-score,ROC-AUC,TN,FP,FN,TP,Train time (s),Predict time (s)
+Multinomial Naive Bayes,96.32,95.57,96.42,96.0,99.25,4080,160,128,3452,33.86,4.38
+Logistic Regression,99.42,99.39,99.36,99.37,99.98,4218,22,23,3557,39.81,3.85
+Linear SVM,99.55,99.55,99.47,99.51,99.98,4224,16,19,3561,39.13,4.45
+Passive Aggressive,99.59,99.55,99.55,99.55,99.99,4224,16,16,3564,39.05,3.8
+Random Forest,99.34,99.63,98.91,99.27,99.98,4227,13,39,3541,56.16,4.49
+Decision Tree,99.54,99.47,99.53,99.5,99.54,4221,19,17,3563,57.87,3.83
