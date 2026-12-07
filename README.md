@@ -96,3 +96,4 @@ Open `http://127.0.0.1:5000` in your browser, paste a news headline or full arti
 ## Limitations & Disclaimer
 * **Style-Based Detection:** The classifier evaluates linguistic and stylistic patterns learned from the training corpus rather than verifying claims against external fact-checking databases. Outputs represent a probabilistic indicator (*Potentially Real* or *Potentially Fake*) rather than definitive proof.
 * **Language & Domain Scope:** Trained exclusively on English-language news articles from the ISOT dataset; performance may vary on short headlines without body context, non-English text, or out-of-domain news sources.
+##THIS IS MY COLLEGE PROJECT FOR THIS SEMESTER
